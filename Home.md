@@ -1,2 +1,5 @@
 ## reactプロジェクト環境構築
-`npx create-react-app [プロジェクト名]`
+[crea-react-appを使用してreactプロジェクトを構築](https://zenn.dev/web_tips/articles/abad1a544f3643)
+[viteを使用してreactプロジェクトを構築](https://qiita.com/futaro0405/items/d8042854e6ab201845cc)
+
+
